@@ -6,5 +6,7 @@
 
 # 구현중
 
-# 예정 목록
-* 
+# 분석예정 목록
+* [고포영어](http://www.go4english.co.kr/xe/)
+* [Flitto](https://www.flitto.com/)
+* [conyac](https://conyac.cc/ko)
