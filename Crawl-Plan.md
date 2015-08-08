@@ -10,3 +10,7 @@
 * [고포영어](http://www.go4english.co.kr/xe/)
 * [Flitto](https://www.flitto.com/)
 * [conyac](https://conyac.cc/ko)
+
+# Contact needs...
+* [WAT 2015 - JPO Patent Corpus](http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/index.html)
+* [KAIST Corpus](http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus)
