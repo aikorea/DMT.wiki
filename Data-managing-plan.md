@@ -11,3 +11,4 @@
 - 일단 날림 페이지라 저 페이지는 수정하지 않고 새로 만드는중...
 - 파일 형식은 처음에 저렇게 긁어서 저렇게 두었지만 json형식으로 corpus에 대한 language명 (en, kr)도 받을 예정
 - DB에도 현재는 index, lang1, data1, lang2, data2, source로 되어있는데 author 추가 예정
+- 메인페이지는 현재 DB의 corpus개수나 통계적 수치를 보여주고 아래에 바로 쿼리를 넣을 수 있도록 만들 예정(PaperTrend 디자인을 따를듯)
