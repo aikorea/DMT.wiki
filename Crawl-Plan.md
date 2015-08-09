@@ -12,5 +12,5 @@
 * [conyac](https://conyac.cc/ko)
 
 # Contact needs...
-* [KAIST Corpus](http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus)
 * [WAT 2015 - JPO Patent Corpus](http://lotus.kuee.kyoto-u.ac.jp/WAT/patent/index.html)
+* [KAIST Corpus](http://semanticweb.kaist.ac.kr/home/index.php/KAIST_Corpus)
