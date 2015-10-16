@@ -4,5 +4,8 @@
 * [Word2Vec](https://code.google.com/p/word2vec/)
 
 ## Translation Model
-* [GroundHog](https://github.com/pascanur/GroundHog)
-* [GroundHog By LISA](https://github.com/lisa-groundhog/GroundHog) 
+* [Blocks-Examples : machine translation](https://github.com/mila-udem/blocks-examples)
+ - [Blocks](https://github.com/mila-udem/blocks)
+* <del>[GroundHog](https://github.com/pascanur/GroundHog)</del>
+* <del>[GroundHog By LISA](https://github.com/lisa-groundhog/GroundHog) </del>
+ - GroundHog는 Blocks로 이전됨.
