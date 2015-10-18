@@ -6,6 +6,7 @@
 ## Translation Model
 * [Blocks-Examples : machine translation](https://github.com/mila-udem/blocks-examples)
  - [Blocks](https://github.com/mila-udem/blocks)
+ - [[Docker에서 샘플 실행|Model Plan Blocks examples with Docker]]
 * <del>[GroundHog](https://github.com/pascanur/GroundHog)</del>
 * <del>[GroundHog By LISA](https://github.com/lisa-groundhog/GroundHog) </del>
  - GroundHog는 Blocks로 이전됨.
