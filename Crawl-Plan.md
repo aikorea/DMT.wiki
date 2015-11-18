@@ -7,7 +7,7 @@
   - 싱크가 맞는 1477개 강연, 411536 문장 크롤
 * [곰플레이어 자막자료실](http://gom.gomtv.com/main/index.html?ch=subtitles&pt=l&menu=subtitles&lang=3&page=1&md5key=)
   - 싱크가 맞는 SAMI(.smi) 한영자막 파일을 파싱
-  - 시험 결과: 30000개 자막 파일 -> 싱크 맞는 한영자막 4605 파일 -> 290만 문장(448MB)
+  - 30000개 자막 파일 -> 싱크 맞는 한영자막 4605 파일 -> 290만 문장(448MB)
   - Encoding detection 시간이 제일 오래 걸림
 
 # 구현중롤
